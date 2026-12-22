@@ -1,0 +1,6 @@
+scenario,n,k,iterative_average_ns,recursive_average_ns
+Data asli (acak),2200,141,7207,21324
+Terurut naik,2200,141,8727,21694
+Terurut turun,2200,141,8120,21993
+Semua nilai sama (k=1),2200,1,5651,19881
+k sangat besar (k=1.000.000),2200,1000000,2104542,5560944
